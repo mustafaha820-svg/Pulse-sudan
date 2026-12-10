@@ -1,0 +1,196 @@
+{
+ "site": {
+  "email": "info@pulse249.org",
+  "address": "",
+  "phone": ""
+ },
+ "hero": {
+  "video": "",
+  "img": ""
+ },
+ "news": [],
+ "events": [],
+ "projects": [],
+ "pubs": [],
+ "people": [
+  {
+   "id": "mustafa",
+   "n": "Mustafa",
+   "role": {
+    "en": "Founder",
+    "de": "Gründer"
+   },
+   "grp": "board",
+   "field": "",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Mustafa is an electrical engineer and the founder of PULSE 249⁴⁹. He leads the administrative and technical work, from organisation, planning and coordination to the technical direction of its engineering activities.",
+    "de": "Mustafa ist Elektroingenieur und Gründer von PULSE 249⁴⁹. Er verantwortet die administrative und technische Arbeit, von Organisation, Planung und Koordination bis zur fachlichen Ausrichtung der ingenieurtechnischen Aktivitäten."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "alfadil",
+   "n": "Alfadil",
+   "role": {
+    "en": "Co-Founder",
+    "de": "Mitgründer"
+   },
+   "grp": "board",
+   "field": "",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Alfadil is a physician and Co-Founder of PULSE 249⁴⁹.",
+    "de": "Alfadil ist Arzt und Mitgründer von PULSE 249⁴⁹."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "alrasheed",
+   "n": "Alrasheed",
+   "role": {
+    "en": "Co-Founder",
+    "de": "Mitgründer"
+   },
+   "grp": "board",
+   "field": "",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Alrasheed is Co-Founder of PULSE 249⁴⁹.",
+    "de": "Alrasheed ist Mitgründer von PULSE 249⁴⁹."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "yasir",
+   "n": "Yasir",
+   "role": {
+    "en": "Board Member",
+    "de": "Vorstandsmitglied"
+   },
+   "grp": "board",
+   "field": "",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Yasir is a Board Member of PULSE 249⁴⁹.",
+    "de": "Yasir ist Vorstandsmitglied von PULSE 249⁴⁹."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "yassin",
+   "n": "Yassin",
+   "role": {
+    "en": "Board Member",
+    "de": "Vorstandsmitglied"
+   },
+   "grp": "board",
+   "field": "",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Yassin is a Board Member of PULSE 249⁴⁹.",
+    "de": "Yassin ist Vorstandsmitglied von PULSE 249⁴⁹."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "bahaa",
+   "n": "Bahaaldeen Mohammed",
+   "role": {
+    "en": "Field Lead · Power System Stability & Resilience",
+    "de": "Leitung Tätigkeitsfeld · Stabilität & Resilienz von Energiesystemen"
+   },
+   "grp": "field",
+   "field": "power",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Bahaaldeen Mohammed, EIT, is a registered Electrical Engineer-in-Training (professional registration) and a dual Ph.D. candidate in Electrical Engineering at the external institutions. His research focuses on transmission system reliability and resilience against extreme weather events, with hands-on experience in contingency, short-circuit, dynamic and stability studies using PSS®E, DIgSILENT PowerFactory, ETAP and Python. He holds an M.Tech. in Power System Engineering (an external institution), an MSc from an external institution and a B.Eng. from an external institution, and is an active member of professional associations.",
+    "de": "Bahaaldeen Mohammed, EIT, ist registrierter Electrical Engineer-in-Training (professional registration) und Doktorand der Elektrotechnik an der an externen Institutionen. Seine Forschung gilt der Zuverlässigkeit und Resilienz von Übertragungsnetzen gegenüber Extremwetter; er verfügt über praktische Erfahrung mit Ausfall-, Kurzschluss-, dynamischen und Stabilitätsstudien (PSS®E, DIgSILENT PowerFactory, ETAP, Python). Er hält einen M.Tech. in Power System Engineering (an external institution), einen MSc (an external institution) und einen B.Eng. (an external institution) and is affiliated with professional associations."
+   },
+   "int": [],
+   "links": []
+  },
+  {
+   "id": "taha",
+   "n": "Mohammed Taha",
+   "role": {
+    "en": "Field Lead · Renewable Energy Integration",
+    "de": "Leitung Tätigkeitsfeld · Renewable Energy Integration"
+   },
+   "grp": "field",
+   "field": "renew",
+   "photo": "",
+   "email": "",
+   "cv": "",
+   "bio": {
+    "en": "Mohammed Taha is an electrical engineer specialising in power system analysis and a PhD candidate at the an external institution. His doctoral research focuses on power system dynamics and on the integration of inverter-based resources (IBR) into the modern grid. He holds an M.Tech. in Power System Engineering from the an external institution and a B.Eng. (Honours) in Electrical Power from an external institution, all with first-class results. He has served as lecturer and teaching assistant at an external institution and as teaching assistant at an external institution. His analysis and simulation experience covers MATLAB/Simulink, PSS®E, PSCAD, DIgSILENT PowerFactory and ETAP, supporting engineering decisions and system design.",
+    "de": "Mohammed Taha ist Elektroingenieur mit Schwerpunkt Netzanalyse und Doktorand am einer externen Institution. Seine Doktorarbeit konzentriert sich auf die Dynamik von Energiesystemen und die Integration umrichterbasierter Ressourcen (IBR) in das moderne Netz. Er hat einen M.Tech. in Power System Engineering vom einer externen Institution und einen B.Eng. (Honours) in Electrical Power von der an external institution, jeweils mit Auszeichnung (First Class). Er war Dozent und wissenschaftlicher Mitarbeiter in der Lehre an der an external institution sowie Lehrassistent am an external institution. Seine Erfahrung in Analyse und Simulation umfasst MATLAB/Simulink, PSS®E, PSCAD, DIgSILENT PowerFactory und ETAP zur Unterstützung von Ingenieurentscheidungen und Systementwurf."
+   },
+   "int": [],
+   "links": []
+  }
+ ],
+ "fields": {
+  "power": {
+   "gallery": [],
+   "videos": [],
+   "docs": [],
+   "services": [],
+   "facilities": [],
+   "head": "bahaa"
+  },
+  "renew": {
+   "gallery": [],
+   "videos": [],
+   "docs": [],
+   "services": [],
+   "facilities": [],
+   "head": "taha"
+  },
+  "embedded": {
+   "gallery": [],
+   "videos": [],
+   "docs": [],
+   "services": [],
+   "facilities": []
+  },
+  "semi": {
+   "gallery": [],
+   "videos": [],
+   "docs": [],
+   "services": [],
+   "facilities": []
+  },
+  "bio": {
+   "gallery": [],
+   "videos": [],
+   "docs": [],
+   "services": [],
+   "facilities": []
+  }
+ },
+ "stem": {
+  "gallery": [],
+  "videos": [],
+  "materials": []
+ },
+ "partners": [],
+ "labs": {}
+}
