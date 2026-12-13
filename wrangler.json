@@ -1,7 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "pulse-sudan",
-  "main": "worker.js",
+  "name": "pulse-sudan-web",
   "compatibility_date": "2026-12-13",
   "assets": {
     "directory": "./",
