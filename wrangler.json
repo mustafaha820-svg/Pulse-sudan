@@ -1,7 +1,11 @@
 {
-  "name": "pulse249sudantech",
-  "compatibility_date": "2026-12-12",
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "post-249-sudan-tech",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-13",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS",
+    "not_found_handling": "404"
   }
 }
